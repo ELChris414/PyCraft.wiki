@@ -1,0 +1,1 @@
+![Achievement Get! Read the Wiki!](https://www.minecraftskinstealer.com/achievement/a.php?i=2&h=Achievement+Get%21&t=Read+the+Wiki%21)
